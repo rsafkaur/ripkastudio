@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ripka Studio | Konten & Sosial Media untuk UMKM Papua</title>
+  <meta name="description" content="Ripka Studio bantu UMKM, kreator dan pengusaha se-Papua bikin konten: editing video, foto & video, desain konten, dan kelola media sosial.">
+  <meta property="og:title" content="Ripka Studio | Konten & Sosial Media untuk UMKM Papua">
+  <meta property="og:description" content="Sa bantu kreator & pemilik usaha se-Papua tampil jelas di media sosial.">
+  <meta property="og:image" content="assets/logo-rs.jpg">
+  <link rel="icon" href="assets/logo-rs.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #F4EFE6;
+      --paper: #FBF8F2;
+      --ink: #161412;
+      --muted: #5E5850;
+      --line: #DDD5C7;
+      --gold: #B8924F;
+      --gold-soft: #E9DCC2;
+      --wine: #5B1E2A;
+      --display: "Anton", "Impact", sans-serif;
+      --serif: "Fraunces", Georgia, serif;
+      --sans: "Inter", system-ui, -apple-system, sans-serif;
+      --wrap: 1120px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--cream); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    img { max-width: 100%; display: block; }
+    .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+    .eyebrow { font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); }
+    .display { font-family: var(--display); font-weight: 400; text-transform: uppercase; line-height: .95; letter-spacing: .005em; }
+    .serif-i { font-family: var(--serif); font-style: italic; font-weight: 400; }
+    .gold { color: var(--gold); }
+
+    /* Nav */
+    header { position: sticky; top: 0; z-index: 50; background: rgba(244,239,230,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .brand img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); background: #fff; }
+    .brand span { font-family: var(--serif); font-size: 20px; letter-spacing: .01em; }
+    .nav ul { display: flex; gap: 28px; list-style: none; }
+    .nav ul a { text-decoration: none; font-size: 14px; font-weight: 500; color: var(--muted); }
+    .nav ul a:hover { color: var(--ink); }
+    .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 999px; font-weight: 600; font-size: 15px; text-decoration: none; transition: transform .15s ease, background .15s ease; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-gold { background: var(--gold); color: #fff; }
+    .btn-gold:hover { background: #a6813f; }
+    .btn-ink { background: var(--ink); color: var(--cream); }
+    .btn-line { border: 1.5px solid var(--ink); color: var(--ink); }
+    .nav .btn { padding: 10px 18px; font-size: 14px; }
+
+    /* Hero */
+    .hero { padding: 88px 0 72px; position: relative; overflow: hidden; }
+    .hero .tag { display: inline-block; font-size: 13px; color: var(--muted); border: 1px solid var(--line); background: var(--paper); padding: 6px 14px; border-radius: 999px; margin-bottom: 28px; }
+    .hero h1 { font-size: clamp(56px, 10vw, 132px); }
+    .hero h1 .gold { display: block; }
+    .hero p.lead { font-size: clamp(18px, 2vw, 22px); max-width: 560px; margin: 28px 0 36px; color: var(--muted); }
+    .hero p.lead strong { color: var(--ink); font-weight: 600; }
+    .hero .ctas { display: flex; flex-wrap: wrap; gap: 14px; }
+    .hero .mark { position: absolute; right: -40px; top: 40px; font-family: var(--serif); font-weight: 600; font-size: clamp(220px, 32vw, 420px); line-height: 1; color: var(--gold-soft); z-index: -1; user-select: none; letter-spacing: -.04em; }
+    .stroke { height: 6px; width: 120px; background: var(--gold); border-radius: 6px; margin: 22px 0 0; transform: rotate(-2deg); }
+
+    /* Sections */
+    section { padding: 96px 0; }
+    .sec-head { max-width: 680px; margin-bottom: 48px; }
+    .sec-head h2 { font-size: clamp(40px, 6vw, 72px); margin-top: 12px; }
+    .sec-head p { color: var(--muted); margin-top: 16px; font-size: 18px; }
+
+    /* Pains */
+    .pains { background: var(--ink); color: var(--cream); }
+    .pains .sec-head p { color: #B9B1A4; }
+    .pain-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .pain { border-radius: 18px; padding: 32px 28px; min-height: 260px; display: flex; flex-direction: column; justify-content: space-between; }
+    .pain h3 { font-size: 40px; }
+    .pain p { margin-top: 18px; font-size: 16px; }
+    .pain .small { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; opacity: .7; margin-bottom: 18px; }
+    .pain.p1 { background: var(--cream); color: var(--ink); }
+    .pain.p2 { background: var(--wine); color: #F6E9EC; }
+    .pain.p2 h3 { font-family: var(--serif); font-style: italic; text-transform: none; font-size: 38px; line-height: 1.1; }
+    .pain.p3 { background: var(--gold); color: var(--ink); }
+
+    /* Services */
+    .svc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .svc { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 32px; display: grid; grid-template-columns: 64px 1fr; gap: 22px; align-items: start; }
+    .icon { width: 64px; height: 64px; border-radius: 50%; background: var(--gold-soft); display: grid; place-items: center; }
+    .icon svg { width: 28px; height: 28px; stroke: var(--ink); fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+    .svc h3 { font-family: var(--display); font-weight: 400; font-size: 30px; text-transform: uppercase; line-height: 1; }
+    .svc .sub { color: var(--gold); font-weight: 600; font-size: 14px; margin: 8px 0 12px; }
+    .svc p { color: var(--muted); font-size: 16px; }
+    .svc ul { margin-top: 14px; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+    .svc li { font-size: 13px; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; background: var(--cream); }
+
+    /* Steps */
+    .steps-sec { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; counter-reset: s; }
+    .step { border-top: 2px solid var(--ink); padding-top: 22px; }
+    .step .n { font-family: var(--display); font-size: 56px; color: var(--gold); line-height: 1; }
+    .step h3 { font-size: 19px; margin: 14px 0 8px; }
+    .step p { color: var(--muted); font-size: 15px; }
+
+    /* About */
+    .about-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; align-items: center; }
+    .portrait { aspect-ratio: 4/5; border-radius: 22px; background: var(--ink); position: relative; overflow: hidden; display: grid; place-items: center; }
+    .portrait img.photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .portrait .fallback { font-family: var(--serif); font-weight: 600; font-size: 180px; color: var(--gold); letter-spacing: -.04em; }
+    .portrait .cap { position: absolute; left: 18px; bottom: 18px; background: var(--cream); color: var(--ink); font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 999px; }
+    .about h2 { font-size: clamp(48px, 7vw, 88px); }
+    .about h2 .gold { display: inline; }
+    .about .intro { font-family: var(--serif); font-size: 24px; line-height: 1.4; margin: 22px 0; }
+    .about p { color: var(--muted); margin-bottom: 14px; }
+    .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 28px; }
+    .fact { border: 1px solid var(--line); background: var(--paper); border-radius: 14px; padding: 16px 18px; }
+    .fact b { display: block; font-size: 15px; }
+    .fact span { font-size: 14px; color: var(--muted); }
+
+    /* Contact */
+    .contact { background: var(--ink); color: var(--cream); text-align: center; }
+    .contact h2 { font-size: clamp(48px, 8vw, 104px); }
+    .contact p { color: #B9B1A4; max-width: 560px; margin: 22px auto 36px; font-size: 18px; }
+    .contact .brief { display: inline-block; text-align: left; background: #221F1C; border: 1px dashed #4A443D; border-radius: 16px; padding: 20px 24px; margin-bottom: 36px; font-size: 15px; color: #DCD4C6; }
+    .contact .brief b { color: var(--gold); }
+    .contact .ctas { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+    .contact .btn-line { border-color: var(--cream); color: var(--cream); }
+    .contact .note { margin-top: 18px; font-size: 14px; color: #8F877B; }
+
+    footer { background: var(--ink); color: #8F877B; border-top: 1px solid #2C2824; padding: 28px 0; font-size: 14px; }
+    footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    footer a { color: #CFC6B8; text-decoration: none; }
+
+    @media (max-width: 900px) {
+      .nav ul { display: none; }
+      .pain-grid, .svc-grid { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr 1fr; }
+      .about-grid { grid-template-columns: 1fr; gap: 40px; }
+      .portrait { max-width: 420px; }
+      section { padding: 72px 0; }
+    }
+    @media (max-width: 540px) {
+      .steps, .facts { grid-template-columns: 1fr; }
+      .svc { grid-template-columns: 1fr; }
+      .hero { padding-top: 56px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="assets/logo-rs.jpg" alt="Logo Ripka Studio"><span>ripkastudio</span></a>
+    <ul>
+      <li><a href="#layanan">Layanan</a></li>
+      <li><a href="#cara-kerja">Cara Kerja</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+    </ul>
+    <a class="btn btn-ink" href="https://ig.me/m/ripkastudio" target="_blank" rel="noopener">DM Sa</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="mark" aria-hidden="true">rs</div>
+    <div class="wrap">
+      <span class="tag">Sosial Media Manajer &amp; Edukator · Jayapura, Papua</span>
+      <h1 class="display">Butuh bantuan<span class="gold">bikin konten?</span></h1>
+      <div class="stroke"></div>
+      <p class="lead">Sa bantu <strong>UMKM, kreator &amp; pengusaha se-Papua</strong> tampil jelas di media sosial, mulai dari ide, rekam, edit, sampai posting.</p>
+      <div class="ctas">
+        <a class="btn btn-gold" href="https://ig.me/m/ripkastudio" target="_blank" rel="noopener">DM untuk kerja sama →</a>
+        <a class="btn btn-line" href="#layanan">Lihat layanan</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAINS -->
+  <section class="pains">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Ko rasa begini juga?</span>
+        <h2 class="display">Usaha jalan, konten macet.</h2>
+        <p>Banyak usaha di Papua punya produk bagus, tapi orang belum tahu. Bukan salah ko pu produk. Kontennya yang perlu dirapikan.</p>
+      </div>
+      <div class="pain-grid">
+        <div class="pain p1">
+          <div>
+            <div class="small">Waktu</div>
+            <h3 class="display">Urus konten masih sendiri?</h3>
+          </div>
+          <p>Jualan, layani pembeli, baru lagi pikir caption. Capek. Biar sa yang pegang kontennya.</p>
+        </div>
+        <div class="pain p2">
+          <div>
+            <div class="small">Penjualan</div>
+            <h3>Ko jago jualan, tapi sepi yang beli?</h3>
+          </div>
+          <p>Konten yang jelas bikin orang percaya, dan orang yang percaya baru mau beli.</p>
+        </div>
+        <div class="pain p3">
+          <div>
+            <div class="small">Profil</div>
+            <h3 class="display">Ko pu profil su jelas?</h3>
+          </div>
+          <p>Orang baru datang, dong harus langsung paham ko jual apa dan cara pesan bagaimana.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="layanan">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Layanan</span>
+        <h2 class="display">Apa yang sa bisa bantu</h2>
+        <p>Ambil satu layanan saja atau gabung semua. Tong sesuaikan dengan ko pu kebutuhan dan budget.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4-2.5z"/></svg></div>
+          <div>
+            <h3>Editing Video</h3>
+            <div class="sub">Reels, TikTok &amp; video pendek</div>
+            <p>Potong, rapikan suara, tambah teks dan musik supaya video ko enak ditonton sampai habis.</p>
+            <ul><li>Reels</li><li>TikTok</li><li>YouTube Shorts</li></ul>
+          </div>
+        </article>
+        <article class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
+          <div>
+            <h3>Foto &amp; Video</h3>
+            <div class="sub">Produksi visual untuk konten</div>
+            <p>Foto produk, video usaha dan konten talking-head yang rapi dan sesuai karakter brand ko.</p>
+            <ul><li>Foto produk</li><li>Video usaha</li><li>Konten talking-head</li></ul>
+          </div>
+        </article>
+        <article class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 16l5-5 4 4 3-3 6 6"/><circle cx="15.5" cy="8.5" r="1.5"/></svg></div>
+          <div>
+            <h3>Desain Konten</h3>
+            <div class="sub">Carousel, Story &amp; materi promosi</div>
+            <p>Desain yang konsisten dan mudah dibaca, jadi feed ko kelihatan profesional dan gampang dikenali.</p>
+            <ul><li>Carousel</li><li>Story</li><li>Poster promo</li></ul>
+          </div>
+        </article>
+        <article class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><circle cx="16" cy="16" r="2.5"/><path d="M16 15v1l.7.7"/></svg></div>
+          <div>
+            <h3>Kelola Media Sosial</h3>
+            <div class="sub">Rencana konten, caption &amp; penjadwalan</div>
+            <p>Sa susun rencana konten bulanan, tulis caption dan atur jadwal posting supaya akun ko tetap aktif.</p>
+            <ul><li>Kalender konten</li><li>Caption</li><li>Penjadwalan</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section id="cara-kerja" class="steps-sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Cara kerja</span>
+        <h2 class="display">Sebelum rekam, tentukan tujuan.</h2>
+        <p>Konten yang bagus mulai dari tahu mau orang tahu apa dan buat apa.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="n">01</div><h3>Kirim pesan</h3><p>DM sa di Instagram: jenis usaha, kebutuhan, dan target waktu.</p></div>
+        <div class="step"><div class="n">02</div><h3>Tong bahas dulu</h3><p>Sa tanya tujuan, target pembeli, dan gaya yang ko mau. Baru sa kasih penawaran.</p></div>
+        <div class="step"><div class="n">03</div><h3>Sa kerjakan</h3><p>Ide, produksi, desain, atau edit sesuai yang su disepakati. Ko cek dan kasih revisi.</p></div>
+        <div class="step"><div class="n">04</div><h3>Siap posting</h3><p>Konten final dikirim atau langsung dijadwalkan di akun ko.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="tentang" class="about">
+    <div class="wrap about-grid">
+      <div class="portrait">
+        <!-- Ganti foto: simpan foto Ripka sebagai assets/ripka.jpg -->
+        <img class="photo" src="assets/ripka.jpg" alt="Ripka, kreator di balik Ripka Studio" onerror="this.remove()">
+        <div class="fallback" aria-hidden="true">rs</div>
+        <div class="cap">Kreator Papua di balik Ripka Studio</div>
+      </div>
+      <div>
+        <span class="eyebrow">Tentang</span>
+        <h2 class="display" style="margin-top:12px">Halo, sa <span class="gold">Ripka.</span></h2>
+        <p class="intro">Sosial media manajer, kreator dan edukator dari Jayapura.</p>
+        <p>Sa mulai Ripka Studio karena lihat banyak usaha di Papua yang produknya bagus tapi belum kelihatan di media sosial. Sa percaya konten yang jujur dan dekat dengan orang Papua bisa bikin usaha lokal tumbuh.</p>
+        <p>Selain kerja untuk klien, sa juga bagi edukasi soal konten dan personal branding di Instagram dan YouTube.</p>
+        <div class="facts">
+          <div class="fact"><b>Certified Virtual Assistant</b><span>SGBVA Batch 27, Agustus 2025</span></div>
+          <div class="fact"><b>Latar belakang</b><span>Hubungan Internasional · S2 Desain (berjalan)</span></div>
+          <div class="fact"><b>Alat kerja</b><span>Canva, CapCut, Notion, Meta Business Suite</span></div>
+          <div class="fact"><b>Fokus</b><span>UMKM &amp; pengusaha se-Papua</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="kontak" class="contact">
+    <div class="wrap">
+      <span class="eyebrow">Kerja sama</span>
+      <h2 class="display" style="margin-top:14px">Tong bahas ko pu <span class="gold">kebutuhan</span> dulu.</h2>
+      <p>Belum yakin mau mulai dari mana? Tra apa-apa. Kirim pesan saja, nanti sa bantu cari yang paling cocok.</p>
+      <div class="brief">Waktu DM, kirim: <b>jenis usaha</b>, <b>kebutuhan</b>, dan <b>target waktu</b>.</div>
+      <div class="ctas">
+        <a class="btn btn-gold" href="https://ig.me/m/ripkastudio" target="_blank" rel="noopener">DM @ripkastudio di Instagram →</a>
+        <a class="btn btn-line" href="https://www.instagram.com/ripkastudio/" target="_blank" rel="noopener">Lihat Instagram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Ripka Studio · Jayapura, Papua</span>
+    <a href="https://www.instagram.com/ripkastudio/" target="_blank" rel="noopener">@ripkastudio</a>
+  </div>
+</footer>
+
+</body>
+</html>
